@@ -63,7 +63,7 @@ suppressWarnings(suppressPackageStartupMessages({
 # indicadores quedan con el mismo formato. Como siempre, `con_cache()` baja cada
 # archivo una sola vez y lo guarda en `datos_clase21/`.
 
-carpeta_datos <- "datos_clase21"
+carpeta_datos <- "datos_clase24"
 dir.create(carpeta_datos, showWarnings = FALSE)
 
 con_cache <- function(nombre, crear) {
@@ -270,7 +270,8 @@ anio_ini <- min(arg$anio)
 anio_fin <- max(arg$anio)
 
 arg |> filter(anio %in% c(anio_ini, 1990, anio_fin))
-
+arg <- arg %>% 
+  mutate(prop = pct / 100)
 
 # 1.2 Paso 1: el gráfico por defecto -------------------------------------------
 # Este es el gráfico que sale con lo mínimo indispensable. Es correcto, pero no

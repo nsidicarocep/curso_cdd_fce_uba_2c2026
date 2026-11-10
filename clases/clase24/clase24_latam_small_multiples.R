@@ -254,7 +254,6 @@ grafico_1 <- juntar(
 grafico_1
 guardar(grafico_1, "06_latam_paso1_destacar")
 
-
 # -----------------------------------------------------------------------------
 # Paso 2. La curva de regresión: ¿por encima o por debajo de lo esperado?
 # -----------------------------------------------------------------------------
