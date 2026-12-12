@@ -40,6 +40,7 @@ Las clases se organizan en dos instancias semanales:
 | Consignas segunda entrega | [Link](https://github.com/nsidicarocep/curso_cdd_fce_uba_2c2026/blob/main/trabajo_practico/consignas_instancia_2.md) |
 | Consignas tercera entrega | [Link](https://github.com/nsidicarocep/curso_cdd_fce_uba_2c2026/blob/main/trabajo_practico/consignas_instancia_3.md) |
 | Devoluciones TP | [Link](https://drive.google.com/drive/u/0/folders/1pAJ5mkK5VvDBm8otpN1R-Z2LIkI2y13_) |
+| Devoluciones finales | [Link](https://drive.google.com/drive/u/0/folders/1C0DRBUOg2filq5p-cwCjAVDeJzlNZgQS) |
 | Paginas interactivas econometría | [Link](https://nsidicarocep.github.io/econometria_interactiva/) |
 | Formulario presentaciones orales | [Link](https://forms.gle/oguR4XUZRVLvS2M17) |
 
